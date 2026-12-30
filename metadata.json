@@ -1,0 +1,6 @@
+{
+  "name": "নূর-এ মদিনা মাদ্রাসা",
+  "description": "নূর-এ মদিনা মাদ্রাসা ব্যবস্থাপনা সিস্টেম - শিক্ষার্থী, শিক্ষক, হাজিরা, ফলাফল, রুটিন ও নোটিশ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
